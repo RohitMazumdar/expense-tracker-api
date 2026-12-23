@@ -187,3 +187,14 @@ curl "http://localhost:8080/expenses/summary?userId=1&month=2026-10"
   }
 }
 ```
+
+
+## Project roadmap
+
+Planned improvements (not yet implemented):
+
+- Add unit and integration tests for expense workflows.
+- Run automated tests in GitHub Actions.
+- Introduce versioned database migrations with Flyway.
+- Add authentication and per-user authorization.
+- Document deployment and API usage with examples.
